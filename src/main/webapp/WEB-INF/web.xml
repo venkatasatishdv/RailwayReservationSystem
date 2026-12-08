@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd"
+         version="6.1">
+    <display-name>Railway Reservation System</display-name>
+
+    <servlet><servlet-name>SearchTrain</servlet-name><servlet-class>com.example.SearchTrainServlet</servlet-class></servlet>
+    <servlet-mapping><servlet-name>SearchTrain</servlet-name><url-pattern>/search</url-pattern></servlet-mapping>
+
+    <servlet><servlet-name>BookTicket</servlet-name><servlet-class>com.example.BookTicketServlet</servlet-class></servlet>
+    <servlet-mapping><servlet-name>BookTicket</servlet-name><url-pattern>/book</url-pattern></servlet-mapping>
+
+    <servlet><servlet-name>Ticket</servlet-name><servlet-class>com.example.TicketServlet</servlet-class></servlet>
+    <servlet-mapping><servlet-name>Ticket</servlet-name><url-pattern>/ticket</url-pattern></servlet-mapping>
+
+    <servlet><servlet-name>ViewBookings</servlet-name><servlet-class>com.example.ViewBookingsServlet</servlet-class></servlet>
+    <servlet-mapping><servlet-name>ViewBookings</servlet-name><url-pattern>/bookings</url-pattern></servlet-mapping>
+
+    <servlet><servlet-name>CancelBooking</servlet-name><servlet-class>com.example.CancelBookingServlet</servlet-class></servlet>
+    <servlet-mapping><servlet-name>CancelBooking</servlet-name><url-pattern>/cancel</url-pattern></servlet-mapping>
+</web-app>

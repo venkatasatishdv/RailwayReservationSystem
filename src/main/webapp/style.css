@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 34px 16px; font-family: Arial, sans-serif; background: #f1f5f9; color: #243247; }
+.container, .hero { max-width: 1100px; margin: 25px auto; padding: 30px; background: white; border-radius: 14px; box-shadow: 0 6px 24px rgba(20, 45, 75, .09); }
+.hero { max-width: 760px; text-align: center; padding: 55px 30px; }
+.narrow { max-width: 520px; }
+h1 { color: #163b63; text-align: center; margin-top: 0; }
+h2 { color: #245b88; }
+.subtitle, .note { color: #64748b; text-align: center; line-height: 1.6; }
+.note { margin-top: 28px; font-size: 13px; }
+.rail-icon { font-size: 52px; margin-bottom: 14px; }
+.menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 35px 0; }
+.button, button { display: inline-block; padding: 11px 17px; background: #1769aa; color: white; border: 0; border-radius: 7px; text-decoration: none; cursor: pointer; font-size: 14px; }
+.button:hover, button:hover { background: #104b7a; }
+.secondary { background: #3b7d65; }
+form:not(.inline) { display: flex; flex-direction: column; gap: 9px; margin-top: 20px; }
+label { font-weight: bold; margin-top: 7px; }
+input { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 15px; }
+form:not(.inline) button { margin-top: 12px; }
+.search-form { display: grid !important; grid-template-columns: 1fr 1fr auto; align-items: end; gap: 10px !important; }
+.search-form button { height: 40px; }
+.table-wrap { overflow-x: auto; margin-top: 22px; }
+table { border-collapse: collapse; width: 100%; background: white; }
+th, td { border: 1px solid #dbe3ec; padding: 11px; text-align: left; white-space: nowrap; }
+th { background: #1769aa; color: white; }
+tr:nth-child(even) { background: #f7f9fc; }
+.small { padding: 7px 10px; }
+.inline { display: inline; }
+.danger { background: #bd3b36; padding: 7px 10px; }
+.danger:hover { background: #8f2925; }
+.train-summary, .ticket { background: #f5f9fd; border: 1px dashed #9bbbd4; border-radius: 9px; padding: 18px; line-height: 1.8; }
+.ticket { margin-top: 20px; }
+a { color: #1769aa; }
+@media (max-width: 700px) { .container, .hero { padding: 22px 15px; } .search-form { grid-template-columns: 1fr !important; } th, td { padding: 8px; font-size: 13px; } }
